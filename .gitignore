@@ -1,0 +1,15 @@
+# Rust build artifacts & backups
+/target/
+**/*.rs.bk
+
+# Generated sample exports
+graph.mmd
+report.json
+
+# OS & Editor files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*.swo
+.env
